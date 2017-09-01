@@ -5,7 +5,7 @@ Download links: https://goo.gl/5XBxHV
 # How to update to the latest version? 
 Download the latest version from the link above.
 
-# What is Type-2 Error?
+# What is Group-Clashing?
 Will be completed soon.
 
 # How to report bugs?
