@@ -53,3 +53,9 @@ You can report bug using Github Issues. But please follow the following guidelin
 3. State what you expect to see after the steps mentioned above
 4. State what you actually see after running those steps mentioned above
 
+# How to load test data?
+1. Open the developer console 
+2. Type in 'load-test-data default'
+3. Press [ENTER]
+![toloadtestdata](https://user-images.githubusercontent.com/23183656/30811364-8cfc2acc-a23a-11e7-9c21-f8a96699e4da.gif)
+
