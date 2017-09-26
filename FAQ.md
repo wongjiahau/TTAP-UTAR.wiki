@@ -50,8 +50,8 @@ As you can see, each of these subject actually doesn't clash with each other, yo
 You can report bug using Github Issues. But please follow the following guideline : 
 1. Specify the Windows version you are using (Windows 7/Windows 8/Windows 10)
 2. State the steps to reproduce the bug
-3. State what you expect to see after the steps mentioned above
-4. State what you actually see after running those steps mentioned above
+3. State what you EXPECT to see after running those steps mentioned above
+4. State what you ACTUALLY  see after running those steps mentioned above
 
 # How to load test data?
 1. Open the developer console 
